@@ -1,7 +1,8 @@
-<!DOCTYPE HTML>
-
-<html lang="es">
-	<head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
 		<title>Jose Felipe Daboin Valera | josedaboinv</title>
 		<meta name="description" content="Portafolio web de Jose Daboin, Web Developer, desarrollo sitios y aplicaciones Web utilizando lenguajes como HTML5 PHP Javascript. Experto en Wordpress">
 		<meta charset="utf-8" />
@@ -21,377 +22,1015 @@
 		<link rel="icon"  type="image/png"  href="favicon2.png">
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<meta name="google-site-verification" content="BMXy4KEHOt7tzAjM5jwN40KdyVfowk1-WPLB0gwUYv4" />
-	</head>
-	<body class="is-preload">
-		
-		<!-- preloader start -->
-		<div id="preloader">
-			<div class="flex-container">
-			<div class="row"> 
-			<div class="flex-item"> 
-				<img src="images/josedaboinpreload.png" class="">
-			</div>
-			</div>
-			</div>
-			
-			<span class="cssload-loader"><img src="images/ball-triangle.svg" width="40" alt=""></span>
-		</div>
-		<!-- /.end preloader -->
-		
-		<!-- Wrapper -->
-			<div id="wrapper" class="top_pg">
 
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
+  <!-- Google Fonts: Space Grotesk (Editorial Display) & JetBrains Mono (Technical Labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-							<!-- Header -->
-								<header id="header">
-									<a href="index.html" class="logo"><strong>Portafolio</strong> Jose Daboin</a>
-									<ul class="icons">
-										<li><a href="https://twitter.com/josedaboinv" target="_blank" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-										<!--
-										<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-										<li><a href="#" class="icon brands fa-snapchat-ghost"><span class="label">Snapchat</span></a></li>
-										<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										<li><a href="#" class="icon brands fa-medium-m"><span class="label">Medium</span></a></li> -->
-									</ul>
-								</header>
+  <!-- GSAP 3 Core -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 
-							<!-- Banner -->
-								<section id="banner">
-									<div class="row">
-										<div class="col-6 col-12-small">
-												<div class="content howare">
-												<header>
-													<h1 class="title-nm">Hola, soy<br />
-													Jose Daboin</h1>
-													<p>Soy Web Developer</p>
-												</header>
-												<p>Con experiencia en el desarrollo Back-End utilizando lenguajes como (Javascript/PHP/MySQL) para crear sistemas seguros, rápidos y robustos con interfaces de usuario intuitivas de fácil uso y aprendizaje utilizando HTML5.<br>
-												Además experto en desarrollo de plugins y temas para Wordpress. </p>
-												<ul class="actions">
-													<li class=""><a style="display:block !important;" href="javascript:void(0)" rel="nofollow"  class="button big targetc btn-nm" data-section="contac_pg">Hagamos algo especial</a></li>
-												</ul>
-											</div>
-										</div>
-										
-										<div class="col-6 col-12-small">
-											<span class="image object">
-												
-												<div class="container-sk">
-												  <div class="skills pc90"><span class="sk-text"><span>HTML</span></span> <span class="porcent-sk">90%</span></div>
-												</div>
-												
-												<div class="container-sk">
-												  <div class="skills pc90"><span class="sk-text"><span>CSS</span></span> <span class="porcent-sk">90%</span></div>
-												</div>
-												<div class="container-sk">
-												  <div class="skills pc85"><span class="sk-text"><span>PHP</span></span> <span class="porcent-sk">85%</span></div>
-												</div>
-												
-												<div class="container-sk">
-												  <div class="skills pc85"><span class="sk-text"><span>MySQL</span></span> <span class="porcent-sk">85%</span></div>
-												</div>
-												
-												<div class="container-sk">
-												  <div class="skills pc80"><span class="sk-text"><span>JavaScript</span></span> <span class="porcent-sk">80%</span></div>
-												</div>
-												
-												<div class="container-sk">
-												  <div class="skills pc50"><span class="sk-text"><span>Diseño de UI</span></span> <span class="porcent-sk">50%</span></div>
-												</div>
-												
-												<div class="container-sk">
-												  <div class="skills pc50"><span class="sk-text"><span>Photoshop</span></span> <span class="porcent-sk">50%</span></div>
-												</div>
+  <style>
+    :root {
+      --bg-base: #080808;
+      --bg-elevated: #0e0e0e;
+      --bg-dock: rgba(12, 12, 12, 0.9);
+      --border-subtle: #1e1e1e;
+      --border-active: rgba(255, 255, 255, 0.28);
+      --text-primary: #f2f2f2;
+      --text-secondary: #8a8a8a;
+      --text-muted: #525252;
+      --accent-dot: #22c55e;
+      --max-2k: 1920px;
+      --font-display: 'Space Grotesk', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
 
-												<div class="container-sk">
-												  <div class="skills pc90"><span class="sk-text"><span>Wordpress</span></span> <span class="porcent-sk">90%</span></div>
-												</div>
-												
-											</span>
-										</div>
-									</div>
-								</section>
-								
-								<!-- servicios -->
-								<section id="servicios">
-									<div class="row">
-										<div class="col-6 col-12-small servicios">
-												<div class="content howare">
-												<header>
-													<h1 class="title-nm">Servicios</h1>
-													<h4>Honsting + Dominio + Sitio Web</h4>
-												</header>
-												<p>El servicio incluye Alojamiento y Dominio por un año.<br><br>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-													El sitio web se entrega en marcha y funcionando perfectamente optimizado 
-													según requerimientos del cliente.<br><br>
+    html, body {
+      width: 100vw;
+      height: 100dvh;
+      overflow: hidden;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-family: var(--font-display);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      -webkit-tap-highlight-color: transparent;
+    }
 
-													El servicio (Página web Dominio y Hosting) esta pensado en el caso de aquellas
-													personas que necesitan que manejen su sitio web y hosting en la parte técnica,
-													donde el cliente solo quiere hacerse cargo de publicar información en caso de que
-													el sitio lo permita, ya que no contara con acceso a el CPANEL del Hosting.<br>
-												</p>
-												<ul class="actions">
-													<li class=""><a style="display:block !important;" href="javascript:void(0)" rel="nofollow"  class="button big targetc btn-nm" data-section="contac_pg">Hagamos algo especial</a></li>
-												</ul>
-											</div>
-										</div>
-										
-										<div class="col-6 col-12-small">
-											<span class="image object">
-												<h1 class="title-nm">Otros</h1>
-												<h4>Desarrollo Web</h4>
-												</header>
-												<p>
-												Puede consultar por medio del formulario de contacto o a través de whatsapp, algunos de ellos: desarrollo
-												de plugins para wordpress, sitios web, entre otros.
-												</p>
-												
-											</span>
-										</div>
-									</div>
-								</section>
+    ::selection {
+      background-color: #f2f2f2;
+      color: #080808;
+    }
 
-							<!-- Section -->
-								<section> 
-									<header class="major caract carac_pg">
-										<h2>Algunas características de mis desarrollos</h2>
-									</header>
-									<div class="features">
-										<article>
-											<span class="icon solid fa-rocket"></span>
-											<div class="content">
-												<h3>Rapidos</h3>
-												<p>Tiempos de carga rápidos, páginas web que cargan en pocos segundos sin lag.</p>
-											</div>
-										</article>
-										<article>
-											<span class="icon solid fa-mobile"></span>
-											<div class="content">
-												<h3>Responsivos</h3>
-												<p>El diseño o interfaz de usuario se adaptara a cualquier dispositivo sea grande o pequeño.</p>
-											</div>
-										</article>
-										<article>
-											<span class="icon solid fa-cogs"></span>
-											<div class="content">
-												<h3>Intuitivos</h3>
-												<p>Gran preferencia por el uso intuitivo de mis sistemas. UX/UI intuitiva.</p>
-											</div>
-										</article>
-										<article>
-											<span class="icon solid fa-lock"></span>
-											<div class="content">
-												<h3>Seguros</h3>
-												<p>La seguridad es una prioridad a la hora de desarrollar sistemas web donde el usuario manipulara data.</p>
-											</div>
-										</article>
-									</div>
-								</section>
+    /* Subtle architectural grid lines in background (100vw full-width) */
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-size: 64px 64px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    }
 
-								<!-- Section -->
-								<section class="proy_pg">
-									<header class="major">
-										<h2>Algunos Proyectos</h2>
-									</header>
-									<div class="posts">
-										<article>
-											<a href="javascript:void(0)" rel="nofollow"  class="image"><img src="images/barf/small.jpg" alt="" /></a>
-											<h3>Calculadora BARF - Plugin</h3>
-											<p>Plugin para wordpress, realiza el calculo basado en la formula BARF, ademas se hicieron las animaciones de los cachorros pasando por sus etapas, datos se envian por correo. </p>
-											<ul class="actions">
-												<li><a href="#" class="button">More</a></li>
-											</ul>
-										</article>
-										<article>
-											<a href="javascript:void(0)" rel="nofollow"  class="image"><img src="images/sis/small.jpg" alt="" /></a>
-											<h3>Sistema Gestión de Proyectos</h3>
-											<p>El sistema se realizo a pedido del cliente desde cero, se hizo análisis y modelado de la estructura y consultas a la Base de Datos, se utilizo PHP, MySQL, HTML, Javascript, CSS.</p>
-											<ul class="actions">
-												<li><a href="#" class="button">More</a></li>
-											</ul>
-										</article>
-										<article>
-											<a href="javascript:void(0)" rel="nofollow"  class="image"><img src="images/arre/small.jpg" alt="" /></a>
-											<h3>Página de arrendamiento</h3>
-											<p>Arrendamiento de propiedades con formulario personalizado el cual captura automaticamente el id nombre de la propiedad y el cliente rellena los demas campos.</p>
-											<ul class="actions">
-												<li><a href="#" class="button">More</a></li>
-											</ul>
-										</article>
-										<article>
-											<a href="javascript:void(0)" rel="nofollow"  class="image"><img src="images/jr/small.jpg" alt="" /></a>
-											<h3>Portafolio JR C.</h3>
-											<p>Web para mostrar información de la empresa y sus proyectos, tema modificada a pedido del cliente.<br></p>
-											<ul class="actions">
-												<li><a href="#" class="button">More</a></li>
-											</ul>
-										</article>
-										<article> 
-											<a href="javascript:void(0)" rel="nofollow" class="image"><img src="images/srv/small.jpg" alt="" /></a>
-											<h3>Página Web para realizar prueba</h3>
-											<p>Página para realizar pruebas a las personas que opten por un cargo, respuesta por email para los adminsitradores y para el que realize la prueba. Sin recarga de página mientras que pasa de una página a otra de la encuesta. 
-</p>
-											<ul class="actions">
-												<li><a href="#" class="button">More</a></li>
-											</ul>
-										</article>
-										<article>
-											<a href="javascript:void(0)"  rel="nofollow" class="image"><img src="images/wpplug2/small.jpg" alt="" /></a>
-											<h3>Carrusel Personalizado - Plugin</h3>
-											<p>Su funcion es mostrar las imagenes de los productos en un carrusel junto a una miniatura de la imagen principal y la descripción del producto. A pedido del cliente.<br></p>
-											<ul class="actions " >
-												<li><a href="#" class="button">More</a></li>
-											</ul>
-										</article>
-									</div>
-								</section>
-								
-								<!-- Section -->
-								<section> 
-									<header class="major caract contac_pg">
-										<h2>Contacto</h2>
-									</header>
-									<!-- Form -->
-									<h3></h3>
+    /* Full-width outer header with 2K inner limit */
+    .top-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 30;
+      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(8, 8, 8, 0.8);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
 
-									<form method="post" action="javascript:void(0)">
-										<div class="row gtr-uniform">
-											<div class="col-6 col-12-xsmall">
-												<input type="text" name="name" id="name" value="" placeholder="Nombre" required />
-											</div>
-											<div class="col-6 col-12-xsmall">
-												<input type="email" name="email" id="email" value="" placeholder="Email" required />
-											</div>
-											<div class="col-6 col-12-xsmall">
-												<input type="text" name="telf" id="telf" value="" placeholder="Teléfono" required />
-											</div>
-											<div class="col-6 col-12-xsmall">												
-											</div>
-											<!-- Break -->
-											<div class="col-12">
-												<select name="category" id="category" required>
-													<option value="">- Asunto -</option>
-													<option value="APP">Desarrollo App Web (PHP-MySQL-HTML-CSS-Javascript)</option>
-													<option value="Página estática">Desarrollo de Página Web estática (Pre-Diseño)</option>
-													<option value="Página Wordpress">Desarrollo de Página Web Wordpress (Pre-Diseño)</option>
-													<option value="Plugin">Desarrollo de Plugin Wordpress</option>
-													<option value="MOD PHP">Modificación PHP ó DB MySQL</option>
-													<option value="MOD WP">Modificación de Wordpress</option>													
-													<option value="Seguridad">Verificar Seguridad de Forms PHP/DB</option>
-													<option value="plantilla HTML">Crear plantilla HTML a partir de diseño gráfico personalizado</option>
-													<option value="plantilla Wordpress">Crear plantilla Wordpress a partir de diseño gráfico personalizado</option>													
-												</select>
-											</div>
-											<!-- Break -->
-											
-											<div class="col-4 col-12-small">
-												<p><b>Tiempo de entrega:</b></p>
-												<input type="radio" id="demo-priority-low" name="demo-priority" >
-												<label for="demo-priority-low">Baja (Hasta 1 mes ó +)</label>
-											</div>
-											<div class="col-4 col-12-small">
-											<p>.</p>
-												<input type="radio" id="demo-priority-normal" name="demo-priority" checked>
-												<label for="demo-priority-normal">Normal (Hasta 2 Semanas)</label>
-											</div>
-											<div class="col-4 col-12-small">
-											<p>.</p>
-												<input type="radio" id="demo-priority-high" name="demo-priority">
-												<label for="demo-priority-high">Alta (Hasta 1 Semana)</label>
-											</div>
-											<!-- Break -->
-											<div class="col-6 col-12-small">
-												
-											</div>
-											<div class="col-6 col-12-small">
-												
-											</div>
-											<!-- Break -->
-											<div class="col-12">
-												
-											</div>
-											<!-- Break -->
-											<div class="col-12">
-											<p id="errorfm"></p>
-											<div class="loader" id="loader"></div>	
-												<ul class="actions">
-													<li>
-														<input type="submit" value="Enviar" id="submitbt1" class="primary" onclick="sumib_form()" />
-													</li>
-													<li><input type="reset" id="rest" value="Reset" /></li>
-												</ul>																							
-											</div>
-										</div>
-									</form>
-								</section>
+    .top-bar-inner {
+      width: 100%;
+      max-width: var(--max-2k);
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
 
-						</div>
-					</div>
+    @media (min-width: 768px) {
+      .top-bar-inner {
+        padding: 1.25rem 3rem;
+      }
+    }
 
-				<!-- Sidebar -->
-					<div id="sidebar">
-						<div class="inner">
+    .brand-tag {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
 
-							<!-- Search -->
-								<section id="search" class="alt">
-									<!--<form  action="#"  autocomplete="off">
-										<input type="text" name="query" id="query" placeholder="Buscar" />
-									</form>-->
-								</section>
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--accent-dot);
+      box-shadow: 0 0 10px rgba(34, 197, 94, 0.6);
+    }
 
-							<!-- Menu -->
-								<nav id="menu">
-									<img src="images/josedaboinv.png" class="logo">
-									
-									<header class="major">
-										<h2>Menu</h2>										
-									</header>
-									
-									<ul>
-										<li><a href="javascript:void(0)" rel="nofollow" class="targetc" data-section="top_pg">Inicio</a></li>
-										<li><a href="javascript:void(0)" rel="nofollow" class="targetc" data-section="servicios">Servicios</a></li>
-										<li><a href="javascript:void(0)" rel="nofollow" class="targetc" data-section="carac_pg">Características</a></li>
-										<li><a href="javascript:void(0)" rel="nofollow" class="targetc" data-section="proy_pg">Proyectos</a></li>
-										<li><a href="javascript:void(0)" rel="nofollow" class="targetc" data-section="contac_pg" >Contacto</a></li>										
-									</ul>
-								</nav>
-							
-							<!-- Section -->
-								<section>
-									<header class="major">
-										<h2>Contactame</h2>
-									</header>
-									<p></p>
-									<ul class="contact">
-										<li class="icon solid fa-envelope"><a href="#" rel="nofollow">josedaboin03@gmail.com</a></li>
-										<li class="icon solid fa-phone">(+56)985991367</li>										
-									</ul>
-								</section>
+    .top-controls {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+    }
 
-							<!-- Footer -->
-								<footer id="footer">
-									<p class="copyright">Edición y animación: <b>Jose Daboin</b>. Design: <a href="https://html5up.net" rel="nofollow">HTML5 UP</a></p>
-								</footer>
+    /* Language Toggle (EN / ES) */
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border-subtle);
+      border-radius: 9999px;
+      padding: 0.2rem;
+      background: var(--bg-elevated);
+    }
 
-						</div>
-					</div>
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: 9999px;
+      cursor: pointer;
+      transition: color 0.2s ease, background-color 0.2s ease;
+    }
 
-			</div>
-			<a class="backtop targetc" id="backtop" data-section="top_pg" rel="nofollow"> <span class="icon solid fa-arrow-up"></span> </a>
-			
-			
-		<!-- Scripts -->
-			<!--<script src="assets/js/jquery-3.4.1.min.js"></script>-->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-			<script src="assets/js/velocity.min.js"></script>
-			<script src="assets/js/other.js"></script>
-	</body>
+    .lang-btn.active {
+      background: var(--text-primary);
+      color: var(--bg-base);
+      font-weight: 500;
+    }
+
+    .slide-counter {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      letter-spacing: 0.05em;
+    }
+
+    .slide-counter span {
+      color: var(--text-primary);
+    }
+
+    /* Horizontal Slides Track */
+    .slides-track {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      width: 300vw;
+      height: 100dvh;
+      will-change: transform;
+    }
+
+    /* Individual Slide Section (100vw full-width, internal vertical scroll for small phones) */
+    .slide-section {
+      width: 100vw;
+      height: 100dvh;
+      flex-shrink: 0;
+      overflow-y: auto;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      padding-top: 5rem;
+      padding-bottom: 6.5rem; /* Safe space for floating dock */
+      scrollbar-width: thin;
+      scrollbar-color: #262626 transparent;
+    }
+
+    .slide-section::-webkit-scrollbar {
+      width: 4px;
+    }
+    .slide-section::-webkit-scrollbar-thumb {
+      background: #262626;
+    }
+
+    /* Inner 2K Container */
+    .container-2k {
+      width: 100%;
+      max-width: var(--max-2k);
+      margin: auto;
+      padding: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .container-2k {
+        padding: 2rem 3rem;
+      }
+    }
+
+    /* Common Editorial Typography */
+    .mono-label {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--text-secondary);
+      display: block;
+      margin-bottom: 1rem;
+    }
+
+    /* =========================================================
+       SLIDE 01: PROFILE
+    ========================================================== */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: end;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1.4fr 0.6fr;
+        gap: 4rem;
+      }
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.85rem, 8vw, 6.75rem);
+      font-weight: 600;
+      line-height: 0.94;
+      letter-spacing: -0.04em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-mono);
+      font-size: clamp(0.85rem, 1.4vw, 1.05rem);
+      color: var(--text-secondary);
+      margin-bottom: 1.75rem;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-bio {
+      font-family: var(--font-display);
+      font-size: clamp(1.05rem, 1.6vw, 1.35rem);
+      line-height: 1.55;
+      color: #cccccc;
+      max-width: 44ch;
+      font-weight: 400;
+      margin-bottom: 2.25rem;
+    }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.9rem 1.6rem;
+      background: var(--text-primary);
+      color: var(--bg-base);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border: 1px solid var(--text-primary);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      background: transparent;
+      color: var(--text-primary);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.98);
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      padding: 0.9rem 1.6rem;
+      background: transparent;
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      border: 1px solid var(--border-subtle);
+      border-radius: 4px;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--border-active);
+      background: var(--bg-elevated);
+    }
+
+    .meta-panel {
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .meta-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 0.85rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+    }
+
+    .meta-item span:first-child {
+      color: var(--text-secondary);
+      text-transform: uppercase;
+    }
+
+    .meta-item span:last-child {
+      color: var(--text-primary);
+      text-align: right;
+    }
+
+    /* =========================================================
+       SLIDE 02: SKILLS / STACK
+    ========================================================== */
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 5vw, 4rem);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      margin-bottom: 2.5rem;
+      line-height: 1;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--border-subtle);
+      border-left: 1px solid var(--border-subtle);
+    }
+
+    @media (min-width: 768px) {
+      .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .skill-col {
+      border-right: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 1.75rem;
+      background: rgba(14, 14, 14, 0.45);
+      transition: background-color 0.25s ease;
+    }
+
+    @media (min-width: 1024px) {
+      .skill-col {
+        padding: 2.5rem;
+      }
+    }
+
+    .skill-col:hover {
+      background: var(--bg-elevated);
+    }
+
+    .skill-index {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+      display: block;
+    }
+
+    .skill-title {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.5rem;
+      color: var(--text-primary);
+    }
+
+    .skill-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .skill-list li {
+      font-family: var(--font-mono);
+      font-size: 0.85rem;
+      color: #bdbdbd;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .skill-list li::before {
+      content: "—";
+      color: var(--text-muted);
+    }
+
+    /* =========================================================
+       SLIDE 03: CONTACT & GOOGLE FORMS
+    ========================================================== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    @media (min-width: 1024px) {
+      .contact-grid {
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 3.5rem;
+      }
+    }
+
+    .contact-desc {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--text-secondary);
+      margin-bottom: 2rem;
+      max-width: 38ch;
+    }
+
+    .direct-links {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--border-subtle);
+      margin-bottom: 2rem;
+    }
+
+    .direct-link {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      text-decoration: none;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      transition: color 0.2s ease, padding-left 0.2s ease;
+    }
+
+    .direct-link:hover {
+      color: #ffffff;
+      padding-left: 0.4rem;
+    }
+
+    /* Dark Frame for Google Form */
+    .form-frame {
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-elevated);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .form-frame-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid var(--border-subtle);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+    }
+
+    .form-viewport {
+      width: 100%;
+      height: 440px;
+      position: relative;
+      background: #0b0b0b;
+    }
+
+    @media (min-width: 768px) {
+      .form-viewport {
+        height: 490px;
+      }
+    }
+
+    .google-iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+      /* Subtle inversion filter to blend standard white Google Form into dark mode seamlessly */
+      filter: invert(0.92) hue-rotate(180deg) contrast(0.95);
+    }
+
+    /* =========================================================
+       BOTTOM FLOATING DOCK
+    ========================================================== */
+    .dock-wrapper {
+      position: fixed;
+      bottom: 1.25rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 40;
+      max-width: 92vw;
+    }
+
+    @media (min-width: 768px) {
+      .dock-wrapper {
+        bottom: 1.75rem;
+      }
+    }
+
+    .floating-dock {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.4rem;
+      background: var(--bg-dock);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 9999px;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.8);
+    }
+
+    .dock-pill {
+      position: absolute;
+      top: 0.4rem;
+      bottom: 0.4rem;
+      left: 0.4rem;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 9999px;
+      pointer-events: none;
+    }
+
+    .dock-btn {
+      position: relative;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.65rem 1.1rem;
+      background: transparent;
+      border: none;
+      border-radius: 9999px;
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+
+    @media (max-width: 480px) {
+      .dock-btn {
+        padding: 0.7rem 0.95rem;
+      }
+      .dock-label {
+        display: none; /* Pure crisp icons on very small phones */
+      }
+    }
+
+    .dock-btn.active {
+      color: var(--text-primary);
+    }
+
+    .dock-btn:hover:not(.active) {
+      color: #d4d4d4;
+    }
+
+    .dock-icon {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Full-width subtle architectural grid -->
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Minimal Top Header (100vw outer, 1920px inner) -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="brand-tag">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>JOSE DABOIN</span>
+      </div>
+
+      <div class="top-controls">
+        <!-- Bilingual Toggle -->
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+        </div>
+
+        <!-- Slide Index Counter -->
+        <div class="slide-counter" aria-hidden="true">
+          <span id="counter-current">01</span> / 03
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Horizontal Slides Viewport -->
+  <main id="slides-track" class="slides-track" aria-live="polite">
+
+    <!-- =========================================================
+         SLIDE 01: PROFILE
+    ========================================================== -->
+    <section class="slide-section" data-slide="0" aria-label="Profile">
+      <div class="container-2k">
+        <div class="hero-grid">
+          
+          <div>
+            <span class="mono-label anim-0" data-i18n="s1_tag">01 // PROFILE</span>
+            <h1 class="hero-title anim-0">JOSE<br>DABOIN</h1>
+            <p class="hero-subtitle anim-0" data-i18n="s1_role">Full-Stack Developer &amp; Web Architect</p>
+            <p class="hero-bio anim-0" data-i18n="s1_bio">
+              Building fast web interfaces, lean backend architectures, and custom digital systems. Focused on clarity, speed, and zero unnecessary bloat.
+            </p>
+            <div class="cta-row anim-0">
+              <button type="button" class="btn-primary" onclick="goToSlide(2)">
+                <span data-i18n="s1_cta_contact">Get in touch</span>
+                <span>→</span>
+              </button>
+              <button type="button" class="btn-ghost" onclick="goToSlide(1)">
+                <span data-i18n="s1_cta_stack">View stack</span>
+              </button>
+            </div>
+          </div>
+
+          <aside class="meta-panel anim-0">
+            <div class="meta-item">
+              <span data-i18n="meta_status_lbl">Status</span>
+              <span data-i18n="meta_status_val">Available for projects</span>
+            </div>
+            <div class="meta-item">
+              <span data-i18n="meta_focus_lbl">Focus</span>
+              <span data-i18n="meta_focus_val">Web Apps &amp; APIs</span>
+            </div>
+            <div class="meta-item">
+              <span data-i18n="meta_nav_lbl">Navigation</span>
+              <span data-i18n="meta_nav_val">Swipe / Keys / Dock</span>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SLIDE 02: SKILLS / STACK
+    ========================================================== -->
+    <section class="slide-section" data-slide="1" aria-label="Skills and Stack">
+      <div class="container-2k">
+        <span class="mono-label anim-1" data-i18n="s2_tag">02 // KNOWLEDGE &amp; STACK</span>
+        <h2 class="section-heading anim-1" data-i18n="s2_heading">Core Capabilities</h2>
+
+        <div class="skills-grid">
+          <!-- Column 1: Backend & Architecture -->
+          <article class="skill-col anim-1">
+            <span class="skill-index">[01]</span>
+            <h3 class="skill-title" data-i18n="sk1_title">Backend &amp; Architecture</h3>
+            <ul class="skill-list">
+              <li>PHP 8+</li>
+              <li>SQLite &amp; MySQL</li>
+              <li>PDO Prepared Security</li>
+              <li>REST APIs</li>
+              <li data-i18n="sk1_item5">Server Architecture</li>
+            </ul>
+          </article>
+
+          <!-- Column 2: Frontend & Motion -->
+          <article class="skill-col anim-1">
+            <span class="skill-index">[02]</span>
+            <h3 class="skill-title" data-i18n="sk2_title">Frontend &amp; Motion</h3>
+            <ul class="skill-list">
+              <li>HTML5 Semantic</li>
+              <li>CSS Grid &amp; Flexbox</li>
+              <li>Vanilla JavaScript (ES6+)</li>
+              <li>GSAP 3 Animations</li>
+              <li data-i18n="sk2_item5">Responsive UI Systems</li>
+            </ul>
+          </article>
+
+          <!-- Column 3: Systems & Integrations -->
+          <article class="skill-col anim-1">
+            <span class="skill-index">[03]</span>
+            <h3 class="skill-title" data-i18n="sk3_title">Systems &amp; Integrations</h3>
+            <ul class="skill-list">
+              <li data-i18n="sk3_item1">Custom CRMs &amp; Dashboards</li>
+              <li>WhatsApp &amp; Telegram APIs</li>
+              <li>Webhooks &amp; Automation</li>
+              <li>Linux &amp; Shared Hosting</li>
+              <li>Git / GitHub Workflows</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SLIDE 03: CONTACT (GOOGLE FORMS EMBED)
+    ========================================================== -->
+    <section class="slide-section" data-slide="2" aria-label="Contact">
+      <div class="container-2k">
+        <div class="contact-grid">
+          
+          <!-- Left Column: Info & Direct Links -->
+          <div class="anim-2">
+            <span class="mono-label" data-i18n="s3_tag">03 // CONTACT</span>
+            <h2 class="section-heading" data-i18n="s3_heading">Start a Conversation</h2>
+            <p class="contact-desc" data-i18n="s3_desc">
+              Send a direct inquiry through the embedded Google Form or reach out via GitHub and email.
+            </p>
+
+            <div class="direct-links">
+              <a href="mailto:josedaboin@proton.me" class="direct-link">
+                <span>EMAIL</span>
+                <span>josedaboin@proton.me ↗</span>
+              </a>
+              <a href="https://github.com/josedaboinv" target="_blank" rel="noopener noreferrer" class="direct-link">
+                <span>GITHUB</span>
+                <span>@josedaboinv ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Dark-Framed Google Form Container -->
+          <div class="form-frame anim-2">
+            <div class="form-frame-header">
+              <span>GOOGLE_FORMS // DIRECT_INQUIRY</span>
+              <span id="form-status-badge" data-i18n="s3_frame_loaded">ACTIVE</span>
+            </div>
+
+            <div class="form-viewport">
+              <iframe
+                id="google-form-iframe"
+                class="google-iframe"
+                src="https://docs.google.com/forms/d/e/1FAIpQLSefKF9iQa-mHxB7sa5hIg9R2rgmMDsupYou-6WhdBYmc45qQw/viewform?embedded=true"
+                title="Contact Form - Jose Daboin"
+                loading="lazy"
+              >Loading…</iframe>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       BOTTOM FLOATING NAVIGATION DOCK
+  ========================================================== -->
+  <nav class="dock-wrapper" aria-label="Section Navigation">
+    <div class="floating-dock">
+      <div id="dock-pill" class="dock-pill" aria-hidden="true"></div>
+
+      <!-- 01: Profile -->
+      <button type="button" class="dock-btn active" data-target="0" aria-label="Profile">
+        <svg class="dock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="12" cy="8" r="4" />
+          <path d="M5 20c1.5-4 12.5-4 14 0" stroke-linecap="round" />
+        </svg>
+        <span class="dock-label" data-i18n="nav_profile">Profile</span>
+      </button>
+
+      <!-- 02: Skills / Terminal -->
+      <button type="button" class="dock-btn" data-target="1" aria-label="Skills">
+        <svg class="dock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <polyline points="4 17 10 11 4 5" stroke-linecap="round" stroke-linejoin="round" />
+          <line x1="12" y1="19" x2="20" y2="19" stroke-linecap="round" />
+        </svg>
+        <span class="dock-label" data-i18n="nav_skills">Stack</span>
+      </button>
+
+      <!-- 03: Contact / Mail -->
+      <button type="button" class="dock-btn" data-target="2" aria-label="Contact">
+        <svg class="dock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <polyline points="3 7 12 13 21 7" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="dock-label" data-i18n="nav_contact">Contact</span>
+      </button>
+    </div>
+  </nav>
+
+  <script>
+    /* =========================================================
+       1. BILINGUAL DICTIONARY (ENGLISH DEFAULT / SPANISH OPTION)
+    ========================================================== */
+    const translations = {
+      en: {
+        s1_tag: "01 // PROFILE",
+        s1_role: "Full-Stack Developer & Web Architect",
+        s1_bio: "Building fast web interfaces, lean backend architectures, and custom digital systems. Focused on clarity, speed, and zero unnecessary bloat.",
+        s1_cta_contact: "Get in touch",
+        s1_cta_stack: "View stack",
+        meta_status_lbl: "Status",
+        meta_status_val: "Available for projects",
+        meta_focus_lbl: "Focus",
+        meta_focus_val: "Web Apps & APIs",
+        meta_nav_lbl: "Navigation",
+        meta_nav_val: "Swipe / Keys / Dock",
+
+        s2_tag: "02 // KNOWLEDGE & STACK",
+        s2_heading: "Core Capabilities",
+        sk1_title: "Backend & Architecture",
+        sk1_item5: "Server Architecture",
+        sk2_title: "Frontend & Motion",
+        sk2_item5: "Responsive UI Systems",
+        sk3_title: "Systems & Integrations",
+        sk3_item1: "Custom CRMs & Dashboards",
+
+        s3_tag: "03 // CONTACT",
+        s3_heading: "Start a Conversation",
+        s3_desc: "Send a direct inquiry through the embedded Google Form or reach out via GitHub and email.",
+        s3_frame_loaded: "ACTIVE",
+
+        nav_profile: "Profile",
+        nav_skills: "Stack",
+        nav_contact: "Contact"
+      },
+      es: {
+        s1_tag: "01 // PERFIL",
+        s1_role: "Desarrollador Full-Stack & Arquitecto Web",
+        s1_bio: "Construyo interfaces web rápidas, arquitecturas backend ligeras y sistemas digitales a medida. Enfocado en claridad, velocidad y cero código innecesario.",
+        s1_cta_contact: "Contactar",
+        s1_cta_stack: "Ver conocimientos",
+        meta_status_lbl: "Estado",
+        meta_status_val: "Disponible para proyectos",
+        meta_focus_lbl: "Enfoque",
+        meta_focus_val: "Apps Web & APIs",
+        meta_nav_lbl: "Navegación",
+        meta_nav_val: "Deslizar / Teclas / Dock",
+
+        s2_tag: "02 // CONOCIMIENTOS & STACK",
+        s2_heading: "Capacidades Principales",
+        sk1_title: "Backend & Arquitectura",
+        sk1_item5: "Arquitectura de Servidores",
+        sk2_title: "Frontend & Movimiento",
+        sk2_item5: "Interfaces Responsivas",
+        sk3_title: "Sistemas & Integraciones",
+        sk3_item1: "CRMs y Paneles a Medida",
+
+        s3_tag: "03 // CONTACTO",
+        s3_heading: "Iniciar Conversación",
+        s3_desc: "Envía una consulta directa mediante el formulario de Google integrado o contáctame por GitHub y correo.",
+        s3_frame_loaded: "ACTIVO",
+
+        nav_profile: "Perfil",
+        nav_skills: "Stack",
+        nav_contact: "Contacto"
+      }
+    };
+
+    let currentLang = 'en';
+    const langButtons = document.querySelectorAll('.lang-btn');
+
+    function setLanguage(lang) {
+      if (!translations[lang]) return;
+      currentLang = lang;
+      document.documentElement.lang = lang;
+
+      langButtons.forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        }
+      });
+
+      // Recalculate dock pill width after text change
+      updateDockPill(currentSlide, true);
+    }
+
+    langButtons.forEach((btn) => {
+      btn.addEventListener('click', () => setLanguage(btn.dataset.lang));
+    });
+
+    /* =========================================================
+       2. GSAP 3 SLIDE NAVIGATION & DOCK PILL
+    ========================================================== */
+    const track = document.getElementById('slides-track');
+    const dockBtns = document.querySelectorAll('.dock-btn');
+    const dockPill = document.getElementById('dock-pill');
+    const counterEl = document.getElementById('counter-current');
+    const totalSlides = 3;
+    let currentSlide = 0;
+
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function updateDockPill(index, animate = true) {
+      const targetBtn = dockBtns[index];
+      if (!targetBtn) return;
+
+      dockBtns.forEach((btn, idx) => {
+        btn.classList.toggle('active', idx === index);
+      });
+
+      gsap.to(dockPill, {
+        x: targetBtn.offsetLeft - 6.4, // matches 0.4rem padding
+        width: targetBtn.offsetWidth,
+        duration: animate && !prefersReducedMotion ? 0.4 : 0,
+        ease: 'power3.out'
+      });
+    }
+
+    function animateSlideEntrance(index) {
+      if (prefersReducedMotion) return;
+      gsap.fromTo(
+        `.anim-${index}`,
+        { y: 18, opacity: 0 },
+        {
+          y: 0,
+          opacity: 1,
+          duration: 0.55,
+          stagger: 0.07,
+          ease: 'power3.out',
+          overwrite: 'auto'
+        }
+      );
+    }
+
+    function goToSlide(index) {
+      if (index < 0 || index >= totalSlides) return;
+      currentSlide = index;
+      counterEl.textContent = String(currentSlide + 1).padStart(2, '0');
+
+      gsap.to(track, {
+        x: `-${currentSlide * 100}vw`,
+        duration: prefersReducedMotion ? 0.05 : 0.65,
+        ease: 'power3.inOut'
+      });
+
+      updateDockPill(currentSlide, true);
+      animateSlideEntrance(currentSlide);
+    }
+
+    dockBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        goToSlide(parseInt(btn.dataset.target, 10));
+      });
+    });
+
+    // Keyboard Arrows Navigation
+    window.addEventListener('keydown', (e) => {
+      const tag = document.activeElement.tagName.toLowerCase();
+      if (tag === 'input' || tag === 'textarea') return;
+      if (e.key === 'ArrowRight') goToSlide(currentSlide + 1);
+      if (e.key === 'ArrowLeft') goToSlide(currentSlide - 1);
+    });
+
+    // Mobile Touch Swipe Navigation
+    let touchStartX = 0;
+    let touchStartY = 0;
+
+    window.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+      touchStartY = e.changedTouches[0].screenY;
+    }, { passive: true });
+
+    window.addEventListener('touchend', (e) => {
+      const diffX = touchStartX - e.changedTouches[0].screenX;
+      const diffY = touchStartY - e.changedTouches[0].screenY;
+
+      if (Math.abs(diffX) > 50 && Math.abs(diffX) > Math.abs(diffY) * 1.4) {
+        if (diffX > 0) goToSlide(currentSlide + 1);
+        else goToSlide(currentSlide - 1);
+      }
+    }, { passive: true });
+
+    window.addEventListener('resize', () => {
+      updateDockPill(currentSlide, false);
+      gsap.set(track, { x: `-${currentSlide * 100}vw` });
+    });
+
+    // Initialize on load
+    window.addEventListener('load', () => {
+      updateDockPill(0, false);
+      animateSlideEntrance(0);
+    });
+  </script>
+</body>
 </html>
